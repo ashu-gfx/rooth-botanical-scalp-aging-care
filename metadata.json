@@ -1,0 +1,6 @@
+{
+  "name": "ROOTH — Botanical Scalp & Aging Care",
+  "description": "A botanical scalp and aging-care hair line from BOTANIST. Powered by spices to nourish the scalp and restore luminous, resilient shine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
